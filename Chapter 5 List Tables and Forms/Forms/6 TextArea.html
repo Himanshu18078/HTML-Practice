@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Textarea Tag</title>
+  </head>
+  <body>
+    <!--
+        TEXTAREA TAG (<textarea>)
+
+        Definition:
+        The <textarea> tag is used to create a multi-line
+        text input field.
+
+        Purpose:
+        It allows users to enter large amounts of text,
+        such as comments, feedback, messages, or descriptions.
+
+        --------------------------------------------------
+
+        Difference Between <input> and <textarea>
+
+        <input>
+        - Single-line input field.
+        - Used for short text.
+
+        <textarea>
+        - Multi-line input field.
+        - Used for long text.
+
+        --------------------------------------------------
+
+        Important Attributes:
+
+        rows
+        - Specifies the visible number of text lines.
+
+        cols
+        - Specifies the visible width of the textarea.
+
+        placeholder
+        - Displays hint text inside the textarea.
+
+        maxlength
+        - Limits the number of characters.
+
+        readonly
+        - Makes the textarea read-only.
+
+        required
+        - Makes the field mandatory.
+
+        --------------------------------------------------
+
+        Interview Questions:
+
+        Q: What is the purpose of the <textarea> tag?
+        A: It is used to create a multi-line text input field.
+
+        Q: Is <textarea> an empty tag?
+        A: No, it is a container tag.
+
+        Q: Which attributes control the size of a textarea?
+        A: rows and cols.
+
+        Q: When should we use <textarea> instead of <input>?
+        A: When users need to enter multiple lines of text.
+    -->
+
+    <h1>Textarea Tag Example</h1>
+
+    <form>
+      <label for="message">Your Message:</label>
+
+      <br /><br />
+
+      <textarea
+        id="message"
+        rows="6"
+        cols="40"
+        placeholder="Enter your message here..."
+      >
+      </textarea>
+
+      <br /><br />
+
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>

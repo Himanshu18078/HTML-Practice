@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Tag</title>
+  </head>
+  <body>
+    <!--
+        Video Tag (<video>)
+
+        Definition:
+        The <video> tag is used to embed and play videos on a webpage.
+
+        Syntax:
+        <video>
+            <source src="video.mp4" type="video/mp4">
+        </video>
+
+        Important Attributes:
+
+        1. src
+           - Specifies the path of the video file.
+
+        2. controls
+           - Displays video controls such as Play, Pause,
+             Volume, and Full Screen.
+
+        3. autoplay
+           - Automatically starts the video when the page loads.
+
+        4. muted
+           - Mutes the video audio.
+
+        5. loop
+           - Repeats the video continuously.
+
+        6. width
+           - Sets the width of the video player.
+
+        7. height
+           - Sets the height of the video player.
+
+        Key Points:
+        1. The <video> tag is a container tag.
+        2. The <source> tag is used inside <video>
+           to specify the video file.
+        3. Multiple source tags can be used for different formats.
+        4. Common video formats: MP4, WebM, OGG.
+
+        Interview Questions:
+
+        Q: Which attribute displays video controls?
+        A: controls
+
+        Q: Which tag is used inside the <video> tag?
+        A: <source>
+
+        Q: Can a video play automatically?
+        A: Yes, by using the autoplay attribute.
+    -->
+
+    <h1>Video Tag Example</h1>
+
+    <video width="500" controls>
+      <source src="sample-video.mp4" type="video/mp4" />
+
+      <!-- Fallback text if video is not supported -->
+      Your browser does not support the video tag.
+    </video>
+    <video src="video.mp4" controls width="500"></video>
+  </body>
+</html>

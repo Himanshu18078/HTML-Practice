@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Radio Button</title>
+  </head>
+  <body>
+    <!--
+        RADIO BUTTON
+
+        Definition:
+        A radio button is created using:
+
+        <input type="radio">
+
+        It allows the user to select ONLY ONE option
+        from a group of options.
+
+        Purpose:
+        Used when multiple choices are available
+        but only one choice can be selected.
+
+        --------------------------------------------------
+
+        Important Attribute:
+
+        name
+
+        - Radio buttons must have the same name value
+          to belong to the same group.
+        - Only one radio button in a group can be selected.
+
+        Example:
+
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+
+        --------------------------------------------------
+
+        Additional Attributes:
+
+        value
+        - Specifies the value sent when selected.
+
+        checked
+        - Makes a radio button selected by default.
+
+        --------------------------------------------------
+
+        Interview Questions:
+
+        Q: Which input type is used to create a radio button?
+        A: type="radio"
+
+        Q: Why is the name attribute important?
+        A: It groups radio buttons together so only
+           one option can be selected.
+
+        Q: Can multiple radio buttons be selected
+           from the same group?
+        A: No.
+
+        Q: Which attribute selects a radio button by default?
+        A: checked
+    -->
+
+    <h1>Radio Button Example</h1>
+
+    <form>
+      <p>Select Your Gender:</p>
+
+      <input type="radio" id="male" name="gender" value="Male" />
+      <label for="male">Male</label>
+
+      <br />
+
+      <input type="radio" id="female" name="gender" value="Female" />
+      <label for="female">Female</label>
+
+      <br />
+
+      <input type="radio" id="other" name="gender" value="Other" checked />
+      <label for="other">Other</label>
+
+      <br /><br />
+
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>

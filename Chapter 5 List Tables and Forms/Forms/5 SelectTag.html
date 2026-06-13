@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Select Tag</title>
+  </head>
+  <body>
+    <!--
+        SELECT TAG (<select>)
+
+        Definition:
+        The <select> tag is used to create a drop-down list
+        from which users can choose an option.
+
+        Purpose:
+        It allows users to select one or more options
+        from a predefined list.
+
+        --------------------------------------------------
+
+        Related Tags:
+
+        <select>
+        - Creates the drop-down menu.
+
+        <option>
+        - Defines an option inside the drop-down list.
+
+        --------------------------------------------------
+
+        Important Attributes:
+
+        name
+        - Specifies the name of the drop-down list.
+
+        multiple
+        - Allows users to select multiple options.
+
+        size
+        - Specifies the number of visible options.
+
+        selected
+        - Makes an option selected by default.
+
+        --------------------------------------------------
+
+        Interview Questions:
+
+        Q: What is the purpose of the <select> tag?
+        A: It is used to create a drop-down list.
+
+        Q: Which tag is used inside the <select> tag?
+        A: <option>
+
+        Q: Which attribute selects an option by default?
+        A: selected
+
+        Q: Which attribute allows multiple selections?
+        A: multiple
+    -->
+
+    <h1>Select Tag Example</h1>
+
+    <form>
+      <label for="course">Choose a Course:</label>
+
+      <select id="course" name="course">
+        <option value="">--Select Course--</option>
+
+        <option value="html">HTML</option>
+
+        <option value="css">CSS</option>
+
+        <option value="javascript" selected>JavaScript</option>
+
+        <option value="react">React</option>
+      </select>
+
+      <br /><br />
+
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>

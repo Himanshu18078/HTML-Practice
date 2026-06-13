@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkbox</title>
+  </head>
+  <body>
+    <!--
+        CHECKBOX
+
+        Definition:
+        A checkbox is created using:
+
+        <input type="checkbox">
+
+        It allows users to select one, multiple,
+        or no options from a list.
+
+        Purpose:
+        Used when multiple selections are allowed.
+
+        --------------------------------------------------
+
+        Difference Between Radio Button and Checkbox
+
+        Radio Button:
+        - Only one option can be selected.
+        - Uses type="radio".
+
+        Checkbox:
+        - Multiple options can be selected.
+        - Uses type="checkbox".
+
+        --------------------------------------------------
+
+        Important Attributes:
+
+        value
+        - Specifies the value submitted when checked.
+
+        checked
+        - Makes the checkbox selected by default.
+
+        disabled
+        - Disables the checkbox.
+
+        --------------------------------------------------
+
+        Interview Questions:
+
+        Q: Which input type is used to create a checkbox?
+        A: type="checkbox"
+
+        Q: Can multiple checkboxes be selected?
+        A: Yes.
+
+        Q: Which attribute checks a checkbox by default?
+        A: checked
+
+        Q: What is the main difference between
+           a checkbox and a radio button?
+        A: A checkbox allows multiple selections,
+           while a radio button allows only one selection.
+    -->
+
+    <h1>Checkbox Example</h1>
+
+    <form>
+      <p>Select Your Skills:</p>
+
+      <input type="checkbox" id="html" value="HTML" />
+      <label for="html">HTML</label>
+
+      <br />
+
+      <input type="checkbox" id="css" value="CSS" />
+      <label for="css">CSS</label>
+
+      <br />
+
+      <input type="checkbox" id="js" value="JavaScript" checked />
+      <label for="js">JavaScript</label>
+
+      <br />
+
+      <input type="checkbox" id="react" value="React" />
+      <label for="react">React</label>
+
+      <br /><br />
+
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Label Tag</title>
+  </head>
+  <body>
+    <!--
+        LABEL TAG (<label>)
+
+        Definition:
+        The <label> tag is used to define a label for
+        an input element in a form.
+
+        Purpose:
+        It helps users understand what information
+        should be entered into an input field.
+
+        Benefits:
+
+        1. Improves form readability.
+        2. Improves accessibility.
+        3. Clicking the label focuses or selects
+           the associated input field.
+
+        --------------------------------------------------
+
+        Associating a Label with an Input
+
+        Step 1:
+        Give the input an id.
+
+        Step 2:
+        Use the same value in the label's for attribute.
+
+        Example:
+
+        <label for="username">Username:</label>
+        <input type="text" id="username">
+
+        --------------------------------------------------
+
+        Important Attribute:
+
+        for
+        - Connects the label with a specific input element.
+        - Value must match the input's id.
+
+        --------------------------------------------------
+
+        Interview Questions:
+
+        Q: What is the purpose of the <label> tag?
+        A: It provides a caption or description for an input field.
+
+        Q: Which attribute is used to connect a label
+           with an input field?
+        A: for
+
+        Q: Which attribute of the input tag is used
+           with the for attribute?
+        A: id
+
+        Q: Why is the <label> tag important?
+        A: It improves usability and accessibility.
+    -->
+
+    <h1>Label Tag Example</h1>
+
+    <form>
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" />
+
+      <br /><br />
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" />
+
+      <br /><br />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" />
+
+      <br /><br />
+
+      <input type="submit" value="Submit" />
+    </form>
+  </body>
+</html>
